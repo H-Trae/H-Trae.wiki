@@ -4,13 +4,19 @@
 ## east Sahara
 a developed, populated region, its the equivelant of europe today. The rivers from the central mountains provide huge amounts of nutrients, people began to notice a slight decrease in water flow. 
 
+### star players
+* Saheli: The capital of Saheli, and for that part the main city of the entire region sits upon a never-ending underground water reservoir. but with the rising need for water, this place has become the most important location for its neighbors. Saheli hasnt invested much in its army, but will soon enough. this will reflected in its mission tree and ideas (army buffs are unlocked later than sooner).  
+
+## west sahara
+the west side of the sahara is a clear night and day region. whist the center and nortwest are poor and underdeveloped, the north and west are enjoying the rich and strategic locations in this region. this is a catalyzer for greed and warmongering.
+
 ### expected features 
-> A pseudo-HRE type system that grands buff to nations >4 provinces
+* A pseudo-HRE type system that grands buff to nations >4 provinces
 
-> A water-level esque crisis where nations fight to take control over the water source (in order to decrease blobbing)
+* A water-level esque crisis where nations fight to take control over the water source (in order to decrease blobbing)
 
-> Wood shortages that bring forth more instability within the region
+* Wood shortages that bring forth more instability within the region
 
-> heavy rivalry with west sahara and the regions north of the Mediterranean 
+* heavy rivalry with west sahara and the regions north of the Mediterranean 
 
-> Region-wide special interactions that are influenced by ongoing crisis (a way better version of support-rebels that can steal water supplies)  
+* Region-wide special interactions that are influenced by ongoing crisis (a way better version of support-rebels that can steal water supplies)  
