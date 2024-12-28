@@ -6,7 +6,11 @@ a developed, populated region, its the equivelant of europe today. The rivers fr
 
 ### expected features 
 > A pseudo-HRE type system that grands buff to nations >4 provinces
+
 > A water-level esque crisis where nations fight to take control over the water source (in order to decrease blobbing)
+
 > Wood shortages that bring forth more instability within the region
+
 > heavy rivalry with west sahara and the regions north of the Mediterranean 
+
 > Region-wide special interactions that are influenced by ongoing crisis (a way better version of support-rebels that can steal water supplies)  
