@@ -8,8 +8,8 @@ a developed, populated region, its the equivelant of europe today. The rivers fr
 * Saheli: The capital of Saheli, and for that part the main city of the entire region sits upon a never-ending underground water reservoir. but with the rising need for water, this place has become the most important location for its neighbors. Saheli hasnt invested much in its army, but will soon enough. this will reflected in its mission tree and ideas (army buffs are unlocked later than sooner).  
 * Marne: With the rising need for water, Marne rulers are destined to get all the water in the region. this makes this nation a warmongering menace in the area. situated in the middle of the sahara, theres room to expand everywhere... but is there enough water to prevent your ever-expanding empire from collapsing? (will get a nasty disaster once the water crisis hits a certain threshold + a certain size
 
-## west sahara
-the west side of the sahara is a clear night and day region. whist the center and nortwest are poor and underdeveloped, the north and west are enjoying the rich and strategic locations in this region. this is a catalyzer for greed and warmongering.
+### others (for personal use)
+* Herbedia: cut in half by Marna, can this nation survive the century?
 
 ### expected features 
 * A pseudo-HRE type system that grands buff to nations >4 provinces
@@ -21,3 +21,7 @@ the west side of the sahara is a clear night and day region. whist the center an
 * heavy rivalry with west sahara and the regions north of the Mediterranean 
 
 * Region-wide special interactions that are influenced by ongoing crisis (a way better version of support-rebels that can steal water supplies)  
+
+
+## west sahara
+the west side of the sahara is a clear night and day region. whist the center and nortwest are poor and underdeveloped, the north and west are enjoying the rich and strategic locations in this region. this is a catalyzer for greed and warmongering.
