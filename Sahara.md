@@ -7,6 +7,8 @@ a developed, populated region, its the equivelant of europe today. The rivers fr
 ### star players
 * Saheli: The capital of Saheli, and for that part the main city of the entire region sits upon a never-ending underground water reservoir. but with the rising need for water, this place has become the most important location for its neighbors. Saheli hasnt invested much in its army, but will soon enough. this will reflected in its mission tree and ideas (army buffs are unlocked later than sooner).  
 * Marne: With the rising need for water, Marne rulers are destined to get all the water in the region. this makes this nation a warmongering menace in the area. situated in the middle of the sahara, theres room to expand everywhere... but is there enough water to prevent your ever-expanding empire from collapsing? (will get a nasty disaster once the water crisis hits a certain threshold + a certain size
+* Ko / Om / Olp: these names are no coincidence, they used to be one country a long time ago (Koolpom). nowadays they have an intense rivalry. Each has their own reason for this. but one thing is the same, they all want to reunite the old kingdom
+* Arapaleen area: many single state entities with a passion for making money. similair to a japanese shogunate, these countries fall under one head-crown. tho theres been a rise in radicals ideas to unite the area. who will succeed. 
 
 ### others (for personal use)
 * Herbedia: cut in half by Marna, can this nation survive the century?
